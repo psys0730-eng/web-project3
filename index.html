@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모던 할 일 관리 앱</title>
+    <meta name="description" content="아름답고 직관적인 디자인을 갖춘 할 일(To-Do) 관리 애플리케이션입니다.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>나의 할 일 <span class="highlight">✨</span></h1>
+            <p class="subtitle">오늘도 생산적인 하루를 보내세요!</p>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <div class="input-group">
+                    <input type="text" id="todo-input" placeholder="새로운 할 일을 입력하세요..." autocomplete="off">
+                    <button type="submit" id="add-btn" aria-label="할 일 추가">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <h2>진행 중 <span id="task-count" class="badge">0</span></h2>
+            </div>
+            <ul id="todo-list" class="todo-list">
+                <!-- 할 일 아이템이 여기에 동적으로 추가됩니다 -->
+            </ul>
+            <div id="empty-state" class="empty-state">
+                <i class="fas fa-clipboard-list"></i>
+                <p>아직 등록된 할 일이 없습니다.</p>
+                <p class="small">새로운 할 일을 추가해보세요!</p>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
